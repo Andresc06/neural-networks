@@ -1,4 +1,4 @@
-# Assignment 7: Neural Networks (Obesity dataset)
+# Neural Networks (Obesity dataset)
 
 ## Overview
 
