@@ -1,0 +1,15 @@
+* #ignore everything
+
+!*.py
+!README.md
+!.gitignore
+
+# Ignore virtual environments
+**/.venv* 
+
+# Ignore all csv files
+*.csv
+# Ignore all png files
+*.png
+# Ignore all __pycache__ directories
+**/__pycache__/
